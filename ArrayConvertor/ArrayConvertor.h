@@ -1,6 +1,4 @@
-#ifndef ARRAY_CONVERTOR_HEADER
-#define ARRAY_CONVERTOR_HEADER
-
+#pragma once
 #include <Windows.h>
 
 //The Object's Exception Codes
@@ -34,5 +32,3 @@ public:
 	// ArrayConvertor Members
 	HRESULT STDMETHODCALLTYPE ConvertArray(const VARIANT *pvarArg1, const VARIANT *pvarArg2, VARIANT *pvarRetVal);
 };
-
-#endif
